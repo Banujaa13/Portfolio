@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banujaa Balachchanthiran | Contact</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="front page.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Banujaa Balachchanthiran</h1>
+        <p class="subtitle">Get in Touch</p>
+    </header>
+    <main>
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required>
+            <br>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <br>
+            <input type="submit" value="Submit">
+        </form>
+        <p id="responseMsg"></p>
+        <p>If you have any questions or comments, feel free to reach out!</p>
+        <ul>
+            <li><a href="mailto:banubala1304@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/banujaa-balachchanthiran-12b067356/" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com/Banujaa13" target="_blank">GitHub</a></li>
+        </ul>
+    </main>
+    <footer>
+        <p>&copy; 2025 Banujaa Balachchanthiran | <a href="mailto:banubala1304@gmail.com">Email Me</a></p>
+    </footer>
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            document.getElementById("responseMsg").innerText = "Thanks for reaching out!";
+        });
+    </script>
+</body>
+</html>
